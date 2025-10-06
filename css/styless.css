@@ -1,0 +1,251 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: "Open Sans", sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Open Sans", Arial;
+  background: #f5f7fb;
+  color: #111;
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+}
+
+.site-header {
+  background: linear-gradient(90deg, #3b82f6, #7c3aed);
+  color: white;
+  padding: 22px 0;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.site-header .subtitle {
+  opacity: 0.95;
+  margin-top: 6px;
+}
+
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 20px;
+  align-items: start;
+  margin-top: 20px;
+}
+
+.search-section {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 12px;
+}
+
+.results-section {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 12px;
+}
+
+.sidebar {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  padding: 12px;
+}
+
+.results-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  align-items: flex-start;
+}
+
+.thumbnail {
+  width: 100px;
+  height: 150px;
+  border-radius: 6px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  background: #e6eef8;
+  display: block;
+}
+
+.card-body h3 {
+  margin: 0 0 6px 0;
+  font-size: 1rem;
+}
+
+.card-body .meta {
+  font-size: 0.85rem;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.card-body .summary {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: #111827;
+  color: white;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.external {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: #3b82f6;
+}
+
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.schedule-list li {
+  padding: 8px;
+  border-radius: 8px;
+  background: #fafafa;
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(2, 6, 23, 0.6);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.18s ease;
+}
+
+.modal.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 10px;
+  padding: 18px;
+  position: relative;
+  max-height: 85vh;
+  overflow: auto;
+}
+
+.modal-close {
+  position: absolute;
+  right: 12px;
+  top: 8px;
+  background: transparent;
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 16px;
+  justify-content: space-evenly;
+  align-items: center;
+  justify-items: stretch;
+}
+
+.episodes-list, .cast-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (max-width: 960px) {
+  .main-grid {
+    grid-template-columns: 1fr;
+  }
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .thumbnail {
+    width: 180px;
+    height: 260px;
+  }
+}
+@media (max-width: 700px) {
+  .results-list {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .card-actions {
+    justify-content: center;
+  }
+  .thumbnail {
+    max-width: 150px;
+    height: 210px;
+  }
+}
+@media (max-width: 699px) {
+  img {
+    width: 50%;
+  }
+}
+.site-footer {
+  margin-top: 22px;
+  padding: 14px 0;
+  text-align: center;
+  color: #666;
+}/*# sourceMappingURL=styless.css.map */
